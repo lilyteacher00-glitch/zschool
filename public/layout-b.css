@@ -295,3 +295,7 @@ img.mo-zero{left:578px!important;top:212px!important;width:444px!important;heigh
 .design-student .slot{background:url(img/v3/square.png) center/100% 100% no-repeat!important;width:70px;height:72px}
 .design-student .res div{background:url(img/v3/square.png) center/100% 100% no-repeat!important}
 .design-student #fb .msg{font-size:36px}.design-student #fb .exp{font-size:26px}.design-student #fb .reward{font-size:36px}
+/* 밤 화면 아이템 버튼 터치 오류 수정 */
+[data-scene="nt"] #panel {
+  z-index: 5;
+}
